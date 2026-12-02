@@ -13,6 +13,8 @@ Publications appear under de la Sierra, V. Q.; Sierra, V. Q.; and Sierra, V.
 
 ## Co-Authored Journal Articles
 
+Merculief, A., Richardson, M., & **de la Sierra, V. Q.** (2026). Indigenous Theories and Frameworks of Human Development: A Scoping Review and Integrative Synthesis. *Human Development*. Advance online publication. <https://doi.org/10.1159/hde/adbag017>
+
 Walker, G. D., Keshen, R., **de la Sierra, V. Q.**, Coser, A., Bearpaw, A., Hansen, W., HorseChief, M., Jones, T., Oosahwee, H., Oosahwee, S., Sorell, T., Stephenson, A., Teuton, C., Wildcat, V., & O’Keefe, V. M. (2026). ᏂᎦᏯᎢᏐ ᎦᏚᎩ ᏂᏨᏁᏍᏗ: Co-Creating a Research Governance Process to Support Indigenous Self-Determination in Community-Based Mental Health Research. *SSM - Mental Health*, *10*, 100693. <https://doi.org/10.1016/j.ssmmh.2026.100693>
 
 Chan, P., Makram, A., **Sierra, V. Q.**, Alvarez Madrazo, S., Assareh, N., Jayanth, N., & Cwik, M. (2026). Systematic Review and Meta-Analysis of Anxiety and Depression Among American Indian and Alaska Native Adolescents in the United States. *American Indian and Alaska Native Mental Health Research, 33*(1), 14–40. <https://doi.org/10.5820/aian.3301.2026.14>
@@ -28,8 +30,6 @@ Figueroa, C. A., Hernandez-Ramos, R., Boone, C. E., Gómez-Pathak, L., Yip, V., 
 **de la Sierra, V. Q.**, Dayal, R. R., Rebman, P., Goklish, N., Metwally, H., Yang, P., Mitchell, K., Werwie, T. R., Begay, R., Adams, R., & Haroz, E. E. (2026). Patient Perceptions of Artificial Intelligence in Suicide Risk Assessment Models: Insights from Three Tribal Communities (76mrh_v3). *SocArXiv*. <https://doi.org/10.31235/osf.io/76mrh_v3>
 
 Dayal, R. R., Goklish, N. A., Adams, R., Rebman, P., Suttle, R., Garcia, M., Mega, J., **de la Sierra, V. Q.**, & Haroz, E. E. (2026). Considerations for Implementing a Machine Learning Model for Suicide Risk in the Health Systems That Serve American Indian Communities. *medRxiv*. <https://doi.org/10.64898/2026.10.05.26364799>
-
-Merculief, A., Richardson, M., & **de la Sierra, V. Q.** (2026). Indigenous Theories and Frameworks of Human Development: A Scoping Review and Integrative Synthesis. *Preprints.org*. <https://doi.org/10.20944/preprints202603.1383.v1>
 
 **Sierra, V. Q.** (2023). Predicting Suicidal Ideation among Native American High Schoolers in California. UC Berkeley: Institute for the Study of Societal Issues. <https://escholarship.org/uc/item/5z1751rw>
 
